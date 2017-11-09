@@ -2,5 +2,5 @@ Here the Datastructure of the DistribuitonGridAnalysisTool should be explained. 
 
 Currently following main substructures exist:
 
-1 [[.Current_Settings]]
-2 [[.System]]
+* [[.Current_Settings]]
+* [[.System]]
