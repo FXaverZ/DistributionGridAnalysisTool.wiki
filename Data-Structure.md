@@ -6,5 +6,5 @@ Currently following main substructures exist:
     + [[.Files]] Einstellungen sämtliche Dateien, auf die zugegriffen wird, betreffend
         - [[.Main_Path]] `string` Pfad, in dem sich GAT_main.m befindet und daher das Programm ausgeführt wird.
 * [[.System]] Allgemeine Systemvariablen
-    + [[.seasons]] `cell` Typen an Jahreszeiten; 1.Spalte programminterne Bezeichnung, 2.Spalte Bezeichnung für User / Ausgabe
+    + [[.seasons]] `cell` Typen an Jahreszeiten
     + [[.weekdays]] `cell` Typen der Wochentage; 1.Spalte programminterne Bezeichnung, 2.Spalte Bezeichnung für User / Ausgabe 
