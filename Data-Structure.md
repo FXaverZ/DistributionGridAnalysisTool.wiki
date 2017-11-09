@@ -8,6 +8,3 @@ Currently following main substructures exist:
 * `.System` Allgemeine Systemvariablen
     + [[.seasons|handles.System.seasons]] `cell` Typen an Jahreszeiten
     + [[.weekdays|handles.System.weekdays]] `cell` Typen der Wochentage
-
-[[.seasons]]
-[[.weekdays]]
